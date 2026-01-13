@@ -51,6 +51,13 @@ export default defineConfig({
               text: "架构选择：单体、模块化与微服务",
               link: "/blog/frontend-frameworks",
             },
+            {
+              text: "屏蔽词系统",
+              link: "/blog/blocked-words.md",
+            },{
+              text: "基于aop的权限校验",
+              link: "/blog/aop-user-verify.md",
+            }
           ],
         },
       ],
