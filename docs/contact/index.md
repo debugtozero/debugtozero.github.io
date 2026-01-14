@@ -219,7 +219,7 @@
   </p>
 
   <div class="social-grid">
-    <a href="https://github.com/yechen123321" target="_blank" class="social-item github">
+    <a href="https://github.com/debugtozero" target="_blank" class="social-item github">
       <div class="social-icon">🐙</div>
       <div class="social-info">
         <h4>GitHub</h4>
