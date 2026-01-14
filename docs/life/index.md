@@ -42,62 +42,6 @@
   </div>
 </div>
 
-<div class="life-card">
-  <div class="life-image">
-    <div class="placeholder-image">🎵</div>
-  </div>
-  <div class="life-content">
-    <div class="life-meta">
-      <span class="life-tag">音乐</span>
-      <span>📅 2024-01-05</span>
-    </div>
-    <h3><a href="./music-jazz">爵士乐的魅力</a></h3>
-    <p>最近迷上了爵士乐，那种即兴的自由与和谐的律动让人着迷。音乐真的是人类最美好的创造之一...</p>
-  </div>
-</div>
-
-<div class="life-card">
-  <div class="life-image">
-    <div class="placeholder-image">🍳</div>
-  </div>
-  <div class="life-content">
-    <div class="life-meta">
-      <span class="life-tag">美食</span>
-      <span>📅 2023-12-28</span>
-    </div>
-    <h3><a href="./cooking-adventure">新年料理尝试</a></h3>
-    <p>新年将至，尝试做几道新菜式。烹饪不仅是为了满足味蕾，更是一种创造和享受的过程...</p>
-  </div>
-</div>
-
-<div class="life-card">
-  <div class="life-image">
-    <div class="placeholder-image">🏛️</div>
-  </div>
-  <div class="life-content">
-    <div class="life-meta">
-      <span class="life-tag">文化</span>
-      <span>📅 2024-01-20</span>
-    </div>
-    <h3><a href="./hefei-museum">合肥博物馆参观记</a></h3>
-    <p>周末参观了合肥博物馆，探寻这座城市的前世今生，感受庐州府地的文化瑰宝...</p>
-  </div>
-</div>
-
-<div class="life-card">
-  <div class="life-image">
-    <div class="placeholder-image">🎤</div>
-  </div>
-  <div class="life-content">
-    <div class="life-meta">
-      <span class="life-tag">音乐</span>
-      <span>📅 2024-01-25</span>
-    </div>
-    <h3><a href="./david-tao-concert">陶喆演唱会现场体验</a></h3>
-    <p>现场感受华语R&B教父的音乐魅力，重温那些陪伴青春岁月的经典歌曲...</p>
-  </div>
-</div>
-
 </div>
 
 ## 分类浏览
@@ -110,31 +54,21 @@
       <h3>旅行</h3>
       <p>32篇分享</p>
     </div>
-    
-    <div class="category-card">
-      <div class="category-icon">📚</div>
-      <h3>阅读</h3>
-      <p>28篇分享</p>
-    </div>
-    
-    <div class="category-card">
+<div class="category-card">
       <div class="category-icon">🎵</div>
       <h3>音乐</h3>
       <p>15篇分享</p>
     </div>
-    
     <div class="category-card">
       <div class="category-icon">🍳</div>
       <h3>美食</h3>
       <p>21篇分享</p>
     </div>
-    
     <div class="category-card">
       <div class="category-icon">🌱</div>
       <h3>生活感悟</h3>
       <p>42篇分享</p>
     </div>
-    
     <div class="category-card">
       <div class="category-icon">📸</div>
       <h3>摄影</h3>
@@ -149,6 +83,7 @@
   color: white;
   border-radius: 20px;
   padding: 3rem 2rem;
+  margin-top: 1rem;
   margin-bottom: 3rem;
   display: flex;
   align-items: center;
