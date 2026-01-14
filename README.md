@@ -36,7 +36,7 @@ npm run preview
 ## 部署到 GitHub Pages
 
 ### 方式一：用户名.github.io 仓库（推荐）
-1. 将代码推送到名为 `用户名.github.io` 的仓库（如：yechen123321.github.io）
+1. 将代码推送到名为 `用户名.github.io` 的仓库（如：debugtozero.github.io）
 2. 在 GitHub 仓库设置中启用 Pages
 3. 选择 "GitHub Actions" 作为部署源
 4. 推送代码到 `main` 分支会自动触发部署
