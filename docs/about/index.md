@@ -1,4 +1,5 @@
 ﻿# 关于我
+
 <div class="about-hero">
   <div class="avatar-section">
     <div class="avatar">
@@ -9,16 +10,18 @@
       <p class="title">后端工程师</p>
       <p class="subtitle">专注分布式系统、数据库与高可用架构，持续输出服务端实践笔记</p>
       <div class="social-links">
-        <a href="https://github.com/yechen123321" target="_blank">GitHub</a>
-        <a href="mailto:yechen123321@outlook.com">Email</a>
+        <a href="https://github.com/debugtozero" target="_blank">GitHub</a>
+        <a href="mailto:18057812356@163.com">Email</a>
       </div>
     </div>
   </div>
 </div>
 
 ## 个人简介
-你好！我是 David，一名后端工程师，拥有 5 年以上服务端开发经验，专注于高并发、高可用系统建设。
-我热爱把复杂问题拆解成清晰可执行的方案，擅长在系统架构、数据库优化与稳定性工程之间找到平衡。
+
+你好！我是 zhu，一名后端菜鸟工程师，目前在一家无人机小厂实习近一年。
+
+开发过GB28181相关功能，国产化数据库，SpringCloud微服务项目。
 
 ### 我的价值观
 
@@ -29,21 +32,13 @@
 - **持续学习** - 关注新技术，但不盲目追新
 
 ## 技能专长
+
 <div class="skills-section">
 
 ### 后端开发
+
 <div class="skill-category">
   <div class="skill-items">
-    <div class="skill-item expert">
-      <div class="skill-info">
-        <span class="skill-name">Go</span>
-        <span class="skill-level">专家级</span>
-      </div>
-      <div class="skill-bar">
-        <div class="skill-progress" style="width: 90%"></div>
-      </div>
-      <p>高并发服务、微服务框架、性能优化</p>
-    </div>
     <div class="skill-item advanced">
       <div class="skill-info">
         <span class="skill-name">Java</span>
@@ -54,30 +49,12 @@
       </div>
       <p>Spring Boot/Spring Cloud 生态与服务治理</p>
     </div>
-    <div class="skill-item advanced">
-      <div class="skill-info">
-        <span class="skill-name">Python</span>
-        <span class="skill-level">高级</span>
-      </div>
-      <div class="skill-bar">
-        <div class="skill-progress" style="width: 80%"></div>
-      </div>
-      <p>数据处理、任务编排与自动化脚本</p>
-    </div>
-    <div class="skill-item intermediate">
-      <div class="skill-info">
-        <span class="skill-name">Node.js</span>
-        <span class="skill-level">中级</span>
-      </div>
-      <div class="skill-bar">
-        <div class="skill-progress" style="width: 70%"></div>
-      </div>
-      <p>轻量服务、BFF 与工具平台</p>
-    </div>
+
   </div>
 </div>
 
 ### 数据与中间件
+
 <div class="skill-category">
   <div class="skill-items">
     <div class="skill-item expert">
@@ -124,6 +101,7 @@
 </div>
 
 ### 平台与运维
+
 <div class="skill-category">
   <div class="skill-items">
     <div class="skill-item advanced">
@@ -169,81 +147,132 @@
   <div class="timeline-marker"></div>
   <div class="timeline-content">
     <div class="timeline-header">
-      <h3>高级后端工程师</h3>
-      <span class="company">科技创新公司</span>
-      <span class="period">2022.03 - 至今</span>
+      <h3>初级后端工程师</h3>
+      <span class="company">安徽省空安信息技术有限公司</span>
+      <span class="period">2025.05 - 至今</span>
     </div>
     <div class="timeline-body">
-      <p>负责交易与订单系统的服务化改造，推动稳定性与可观测性建设。</p>
+      <p>负责无人机系统一网统飞开发，多项设备嵌入无人机系统。</p>
       <ul>
-        <li>设计 API 网关与统一鉴权，接口一致性提升</li>
-        <li>数据库索引与查询优化，核心接口 P95 降低 35%</li>
-        <li>引入链路追踪与告警体系，故障定位效率提升</li>
-        <li>推动容量规划与压测体系建设</li>
-      </ul>
-      <div class="tech-stack">
-        <span>Go</span>
-        <span>MySQL</span>
-        <span>Redis</span>
-        <span>Kafka</span>
-        <span>Kubernetes</span>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="timeline-item">
-  <div class="timeline-marker"></div>
-  <div class="timeline-content">
-    <div class="timeline-header">
-      <h3>后端工程师</h3>
-      <span class="company">互联网公司</span>
-      <span class="period">2020.06 - 2022.02</span>
-    </div>
-    <div class="timeline-body">
-      <p>负责用户与内容服务的微服务拆分与持续交付。</p>
-      <ul>
-        <li>服务拆分与协议治理，提升团队并行效率</li>
-        <li>引入读写分离与缓存策略，降低数据库负载</li>
-        <li>搭建 CI/CD 管线，发布效率提升</li>
-        <li>建设基础指标监控与告警</li>
+        <li>需求文档和技术设计文档，完成后端代码的编写</li>
+        <li>主要使用Java语言及Spring框架进行后端开发</li>
+        <li>通过GB28181标准进行开发，对接多个厂家</li>
+        <li>无人机联合无人车功能开发无人装备智能巡检系统</li>
       </ul>
       <div class="tech-stack">
         <span>Java</span>
-        <span>Spring Boot</span>
-        <span>PostgreSQL</span>
-        <span>RabbitMQ</span>
+        <span>MySQL</span>
+        <span>Redis</span>
+        <span>GB28181</span>
         <span>Docker</span>
       </div>
     </div>
   </div>
 </div>
 
-<div class="timeline-item">
-  <div class="timeline-marker"></div>
-  <div class="timeline-content">
-    <div class="timeline-header">
-      <h3>平台工程师</h3>
-      <span class="company">软件公司</span>
-      <span class="period">2019.03 - 2020.05</span>
-    </div>
-    <div class="timeline-body">
-      <p>参与平台基础设施与运维自动化建设。</p>
-      <ul>
-        <li>搭建日志检索与监控平台</li>
-        <li>开发任务编排与数据采集工具</li>
-        <li>推动发布流程标准化</li>
-        <li>完善服务健康检查与巡检机制</li>
-      </ul>
-      <div class="tech-stack">
-        <span>Python</span>
-        <span>ELK</span>
-        <span>Prometheus</span>
-        <span>GitLab CI</span>
-      </div>
-    </div>
-  </div>
-</div>
+[//]: # (<div class="timeline-item">)
+
+[//]: # (  <div class="timeline-marker"></div>)
+
+[//]: # (  <div class="timeline-content">)
+
+[//]: # (    <div class="timeline-header">)
+
+[//]: # (      <h3>后端工程师</h3>)
+
+[//]: # (      <span class="company">互联网公司</span>)
+
+[//]: # (      <span class="period">2020.06 - 2022.02</span>)
+
+[//]: # (    </div>)
+
+[//]: # (    <div class="timeline-body">)
+
+[//]: # (      <p>负责用户与内容服务的微服务拆分与持续交付。</p>)
+
+[//]: # (      <ul>)
+
+[//]: # (        <li>服务拆分与协议治理，提升团队并行效率</li>)
+
+[//]: # (        <li>引入读写分离与缓存策略，降低数据库负载</li>)
+
+[//]: # (        <li>搭建 CI/CD 管线，发布效率提升</li>)
+
+[//]: # (        <li>建设基础指标监控与告警</li>)
+
+[//]: # (      </ul>)
+
+[//]: # (      <div class="tech-stack">)
+
+[//]: # (        <span>Java</span>)
+
+[//]: # (        <span>Spring Boot</span>)
+
+[//]: # (        <span>PostgreSQL</span>)
+
+[//]: # (        <span>RabbitMQ</span>)
+
+[//]: # (        <span>Docker</span>)
+
+[//]: # (      </div>)
+
+[//]: # (    </div>)
+
+[//]: # (  </div>)
+
+[//]: # (</div>)
+
+[//]: # ()
+
+[//]: # (<div class="timeline-item">)
+
+[//]: # (  <div class="timeline-marker"></div>)
+
+[//]: # (  <div class="timeline-content">)
+
+[//]: # (    <div class="timeline-header">)
+
+[//]: # (      <h3>平台工程师</h3>)
+
+[//]: # (      <span class="company">软件公司</span>)
+
+[//]: # (      <span class="period">2019.03 - 2020.05</span>)
+
+[//]: # (    </div>)
+
+[//]: # (    <div class="timeline-body">)
+
+[//]: # (      <p>参与平台基础设施与运维自动化建设。</p>)
+
+[//]: # (      <ul>)
+
+[//]: # (        <li>搭建日志检索与监控平台</li>)
+
+[//]: # (        <li>开发任务编排与数据采集工具</li>)
+
+[//]: # (        <li>推动发布流程标准化</li>)
+
+[//]: # (        <li>完善服务健康检查与巡检机制</li>)
+
+[//]: # (      </ul>)
+
+[//]: # (      <div class="tech-stack">)
+
+[//]: # (        <span>Python</span>)
+
+[//]: # (        <span>ELK</span>)
+
+[//]: # (        <span>Prometheus</span>)
+
+[//]: # (        <span>GitLab CI</span>)
+
+[//]: # (      </div>)
+
+[//]: # (    </div>)
+
+[//]: # (  </div>)
+
+[//]: # (</div>)
 
 </div>
 
@@ -254,53 +283,74 @@
     <div class="education-icon">🎓</div>
     <div class="education-content">
       <h3>计算机科学与技术 - 学士学位</h3>
-      <p class="university">某知名大学</p>
-      <p class="period">2015 - 2019</p>
+      <p class="university">安徽信息工程学院</p>
+      <p class="period">2022 - 2026</p>
       <p class="description">主修课程包括数据结构、算法设计、数据库系统与分布式系统等。</p>
     </div>
   </div>
 </div>
 
 ## 认证与成就
+
 <div class="achievements-grid">
   <div class="achievement-card">
     <div class="achievement-icon">🏆</div>
     <h4>技术认证</h4>
-    <ul>
-      <li>AWS Certified Solutions Architect</li>
-      <li>CKA (Kubernetes)</li>
-      <li>Redis Certified Developer</li>
-    </ul>
+
+[//]: # (    <ul>)
+
+[//]: # (      <li>AWS Certified Solutions Architect</li>)
+
+[//]: # (      <li>CKA &#40;Kubernetes&#41;</li>)
+
+[//]: # (      <li>Redis Certified Developer</li>)
+
+[//]: # (    </ul>)
   </div>
 
   <div class="achievement-card">
     <div class="achievement-icon">📝</div>
     <h4>技术文章</h4>
-    <ul>
-      <li>累计输出技术文章 30+ 篇</li>
-      <li>总阅读量超过 100k</li>
-      <li>多篇文章被技术社区推荐</li>
-    </ul>
+
+[//]: # (    <ul>)
+
+[//]: # (      <li>累计输出技术文章 30+ 篇</li>)
+
+[//]: # (      <li>总阅读量超过 100k</li>)
+
+[//]: # (      <li>多篇文章被技术社区推荐</li>)
+
+[//]: # (    </ul>)
   </div>
 
   <div class="achievement-card">
     <div class="achievement-icon">🌟</div>
     <h4>开源贡献</h4>
-    <ul>
-      <li>参与开源项目提交与维护</li>
-      <li>贡献代码到基础设施项目</li>
-      <li>维护内部工具链与脚手架</li>
-    </ul>
+
+[//]: # (    <ul>)
+
+[//]: # (      <li>参与开源项目提交与维护</li>)
+
+[//]: # (      <li>贡献代码到基础设施项目</li>)
+
+[//]: # (      <li>维护内部工具链与脚手架</li>)
+
+[//]: # (    </ul>)
   </div>
 
   <div class="achievement-card">
     <div class="achievement-icon">🎤</div>
     <h4>技术分享</h4>
-    <ul>
-      <li>技术分享会 10+ 场</li>
-      <li>团队内训与新人成长指导</li>
-      <li>参与社区技术活动</li>
-    </ul>
+
+[//]: # (    <ul>)
+
+[//]: # (      <li>技术分享会 10+ 场</li>)
+
+[//]: # (      <li>团队内训与新人成长指导</li>)
+
+[//]: # (      <li>参与社区技术活动</li>)
+
+[//]: # (    </ul>)
   </div>
 </div>
 
@@ -318,8 +368,8 @@
 
 如需技术交流或合作，欢迎通过以下方式联系我：
 
-- **邮箱**: [yechen123321@outlook.com](mailto:yechen123321@outlook.com)
-- **GitHub**: [github.com/yechen123321](https://github.com/yechen123321)
+- **邮箱**: [18057812356@163.com](mailto:18057812356@163.com)
+- **GitHub**: [github.com/debugtozero](https://github.com/yechen123321)
 
 ---
 
@@ -419,6 +469,7 @@ _"把复杂问题拆成可执行的小步骤，稳定、可靠、可演进。"_
 }
 
 .skill-category {
+  margin-top: 2rem;
   margin-bottom: 2rem;
 }
 
