@@ -73,15 +73,11 @@ export default defineConfig({
           items: [
             { text: "山间徒步之旅", link: "/life/travel-mountain" },
             { text: "《深度工作》读后感", link: "/life/book-thinking" },
-            { text: "爵士乐的魅力", link: "/life/music-jazz" },
-            { text: "新年料理尝试", link: "/life/cooking-adventure" },
-            { text: "合肥博物馆参观记", link: "/life/hefei-museum" },
-            { text: "陶喆演唱会现场体验", link: "/life/david-tao-concert" },
           ],
         },
       ],
     },
-    socialLinks: [{ icon: "github", link: "https://github.com/yechen123321" }],
+    socialLinks: [{ icon: "github", link: "https://github.com/debugtozero" }],
     footer: {
       message: `
         <div class="custom-footer">
