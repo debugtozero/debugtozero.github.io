@@ -226,10 +226,10 @@
         <p>项目与工程实践分享</p>
       </div>
     </a>
-    <a href="https://juejin.cn/user/200555310356555" target="_blank" class="social-item juejin">
+    <a href="https://blog.csdn.net/zhugj_" target="_blank" class="social-item juejin">
       <div class="social-icon">💎</div>
       <div class="social-info">
-        <h4>掘金</h4>
+        <h4>CSDN</h4>
         <p>后端技术文章与经验总结</p>
       </div>
     </a>
