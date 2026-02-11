@@ -369,7 +369,7 @@
 如需技术交流或合作，欢迎通过以下方式联系我：
 
 - **邮箱**: [18057812356@163.com](mailto:18057812356@163.com)
-- **GitHub**: [github.com/debugtozero](https://github.com/yechen123321)
+- **GitHub**: [github.com/debugtozero](https://github.com/debugtozero)
 
 ---
 
